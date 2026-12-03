@@ -50,12 +50,12 @@ class Spider(BaseSpider):
     SITES = {
         "lzi": {
             "name": "🎬量子资源",
-            "api": "https://cj.lziapi.com/api.php/provide/vod/",
+            "api": "http://cj.lziapi.com/api.php/provide/vod/",
             "flag_keys": ["lzm3u8", "lzi"]
         },
         "ffzy": {
             "name": "🎞️非凡资源",
-            "api": "http://ffzy1.tv/api.php/provide/vod/",
+            "api": "http://ffzy5.tv/api.php/provide/vod/",
             "flag_keys": ["ffm3u8", "ffzy"]
         },
         "suoni": {
@@ -70,7 +70,7 @@ class Spider(BaseSpider):
         },
         "bfzy": {
             "name": "🌪️暴风资源",
-            "api": "https://app.bfzyapi.com/api.php/provide/vod/",
+            "api": "https://bfzyapi.com/api.php/provide/vod/",
             "flag_keys": ["bfzym3u8", "bfzy"]
         },
         "ikun": {
