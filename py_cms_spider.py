@@ -55,7 +55,7 @@ class Spider(BaseSpider):
         },
         "ffzy": {
             "name": "🎞️非凡资源",
-            "api": "http://ffzy5.tv/api.php/provide/vod/",
+            "api": "http://ffzy1.tv/api.php/provide/vod/",
             "flag_keys": ["ffm3u8", "ffzy"]
         },
         "suoni": {
@@ -115,7 +115,7 @@ class Spider(BaseSpider):
         },
         "360zy": {
             "name": "🛡️360资源",
-            "api": "https://360zy.com/api.php/provide/vod/",
+            "api": "https://360zy5.com/api.php/provide/vod/",
             "flag_keys": ["360m3u8", "360zy"]
         },
         "haiwaikan": {

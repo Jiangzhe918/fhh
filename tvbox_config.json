@@ -20,6 +20,15 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
+      "name": "⚡ Guovin 自动测速电视直播",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
       "name": "📡 vbskycn 央卫全聚合直播",
       "type": 0,
       "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
@@ -38,9 +47,9 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
-      "name": "⚡ Guovin 自动测速电视直播",
+      "name": "🛰️ Joevess 央视卫视精选源",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
+      "url": "https://raw.githubusercontent.com/joevess/IPTV/main/home.m3u8",
       "playerType": 1,
       "ua": "okhttp/3.15",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
@@ -50,15 +59,6 @@
       "name": "🌐 vbskycn IPv6 专线直播",
       "type": 0,
       "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv6.txt",
-      "playerType": 1,
-      "ua": "okhttp/3.15",
-      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "🛰️ Joevess 央视卫视精选源",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/joevess/IPTV/main/home.m3u8",
       "playerType": 1,
       "ua": "okhttp/3.15",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
@@ -116,15 +116,6 @@
       "filterable": 1
     },
     {
-      "key": "bfzy_cms",
-      "name": "🌪️ 暴风资源 (爽文短剧/4K综合)",
-      "type": 1,
-      "api": "http://bfzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "jisu_cms",
       "name": "🚀 极速资源 (动漫/短剧强站)",
       "type": 1,
@@ -134,10 +125,10 @@
       "filterable": 1
     },
     {
-      "key": "ffzy_cms",
-      "name": "🎞️ 非凡资源 (老牌综合/豆瓣高分)",
+      "key": "guangsu_cms",
+      "name": "⚡ 光速资源 (高速CDN/体育赛事)",
       "type": 1,
-      "api": "http://ffzy5.tv/api.php/provide/vod/",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -152,10 +143,10 @@
       "filterable": 1
     },
     {
-      "key": "guangsu_cms",
-      "name": "⚡ 光速资源 (高速CDN/体育赛事)",
+      "key": "ffzy_cms",
+      "name": "🎞️ 非凡资源 (老牌综合/豆瓣高分)",
       "type": 1,
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "api": "http://ffzy1.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -179,15 +170,6 @@
       "filterable": 1
     },
     {
-      "key": "haohua_cms",
-      "name": "💎 豪华资源 (多线容灾/短剧高更)",
-      "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "baidu_cms",
       "name": "🐾 百度资源 (多线容灾/备用源)",
       "type": 1,
@@ -197,10 +179,28 @@
       "filterable": 1
     },
     {
+      "key": "haohua_cms",
+      "name": "💎 豪华资源 (多线容灾/短剧高更)",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "bfzy_cms",
+      "name": "🌪️ 暴风资源 (爽文短剧/4K综合)",
+      "type": 1,
+      "api": "http://bfzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "360_cms",
       "name": "🛡️ 360资源 (短剧细分/备用源)",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
+      "api": "https://360zy5.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

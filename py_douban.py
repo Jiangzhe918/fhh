@@ -48,7 +48,7 @@ class Spider(BaseSpider):
         },
         "ffzy": {
             "name": "🎞️非凡资源",
-            "api": "http://ffzy5.tv/api.php/provide/vod/"
+            "api": "http://ffzy1.tv/api.php/provide/vod/"
         },
         "suoni": {
             "name": "🎧索尼资源",
@@ -96,7 +96,7 @@ class Spider(BaseSpider):
         },
         "360zy": {
             "name": "🛡️360资源",
-            "api": "https://360zy.com/api.php/provide/vod/"
+            "api": "https://360zy5.com/api.php/provide/vod/"
         },
         "haiwaikan": {
             "name": "🌍海外看",
