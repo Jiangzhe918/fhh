@@ -55,12 +55,12 @@ class Spider(BaseSpider):
         },
         "ffzy": {
             "name": "🎞️非凡资源",
-            "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
+            "api": "http://ffzy1.tv/api.php/provide/vod/",
             "flag_keys": ["ffm3u8", "ffzy"]
         },
         "suoni": {
             "name": "🎧索尼资源",
-            "api": "http://suoniapi.com/api.php/provide/vod/",
+            "api": "https://suoniapi.com/api.php/provide/vod/",
             "flag_keys": ["snm3u8", "suoni"]
         },
         "jisu": {
@@ -100,7 +100,7 @@ class Spider(BaseSpider):
         },
         "wujin": {
             "name": "♾️无尽资源",
-            "api": "https://api.wujinapi.com/api.php/provide/vod/",
+            "api": "https://api.wujinapi.me/api.php/provide/vod/",
             "flag_keys": ["wjm3u8", "wujin"]
         },
         "haohua": {
