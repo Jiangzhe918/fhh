@@ -52,7 +52,7 @@ class Spider(BaseSpider):
         },
         "suoni": {
             "name": "🎧索尼资源",
-            "api": "https://suoniapi.com/api.php/provide/vod/"
+            "api": "http://suoniapi.com/api.php/provide/vod/"
         },
         "jisu": {
             "name": "🚀极速资源",
@@ -60,7 +60,7 @@ class Spider(BaseSpider):
         },
         "bfzy": {
             "name": "🌪️暴风资源",
-            "api": "https://bfzyapi.com/api.php/provide/vod/"
+            "api": "https://app.bfzyapi.com/api.php/provide/vod/"
         },
         "ikun": {
             "name": "🏀iKun资源",
