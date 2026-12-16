@@ -70,12 +70,12 @@ class Spider(BaseSpider):
         },
         "bfzy": {
             "name": "🌪️暴风资源",
-            "api": "https://bfzyapi.com/api.php/provide/vod/",
+            "api": "http://bfzyapi.com/api.php/provide/vod/",
             "flag_keys": ["bfzym3u8", "bfzy"]
         },
         "ikun": {
             "name": "🏀iKun资源",
-            "api": "http://ikunzyapi.com/api.php/provide/vod/",
+            "api": "https://ikunzyapi.com/api.php/provide/vod/",
             "flag_keys": ["ikm3u8", "ikun"]
         },
         "wolong": {
@@ -110,7 +110,7 @@ class Spider(BaseSpider):
         },
         "baidu": {
             "name": "🐾百度资源",
-            "api": "http://api.apibdzy.com/api.php/provide/vod/",
+            "api": "https://api.apibdzy.com/api.php/provide/vod/",
             "flag_keys": ["bdxm3u8", "bdzy"]
         },
         "360zy": {
