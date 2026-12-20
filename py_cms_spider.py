@@ -70,12 +70,12 @@ class Spider(BaseSpider):
         },
         "bfzy": {
             "name": "🌪️暴风资源",
-            "api": "http://bfzyapi.com/api.php/provide/vod/",
+            "api": "https://app.bfzyapi.com/api.php/provide/vod/",
             "flag_keys": ["bfzym3u8", "bfzy"]
         },
         "ikun": {
             "name": "🏀iKun资源",
-            "api": "https://ikunzyapi.com/api.php/provide/vod/",
+            "api": "http://ikunzyapi.com/api.php/provide/vod/",
             "flag_keys": ["ikm3u8", "ikun"]
         },
         "wolong": {
