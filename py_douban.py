@@ -44,7 +44,7 @@ class Spider(BaseSpider):
     CMS_SITES = {
         "lzi": {
             "name": "🎬量子资源",
-            "api": "http://cj.lziapi.com/api.php/provide/vod/"
+            "api": "https://cj.lziapi.com/api.php/provide/vod/"
         },
         "ffzy": {
             "name": "🎞️非凡资源",
@@ -52,7 +52,7 @@ class Spider(BaseSpider):
         },
         "suoni": {
             "name": "🎧索尼资源",
-            "api": "http://suoniapi.com/api.php/provide/vod/"
+            "api": "https://suoniapi.com/api.php/provide/vod/"
         },
         "jisu": {
             "name": "🚀极速资源",
@@ -60,7 +60,7 @@ class Spider(BaseSpider):
         },
         "bfzy": {
             "name": "🌪️暴风资源",
-            "api": "http://bfzyapi.com/api.php/provide/vod/"
+            "api": "https://bfzyapi.com/api.php/provide/vod/"
         },
         "ikun": {
             "name": "🏀iKun资源",

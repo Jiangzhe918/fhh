@@ -110,7 +110,16 @@
       "key": "suoni_cms",
       "name": "🎧 索尼资源 (短剧王牌/综合/动漫)",
       "type": 1,
-      "api": "http://suoniapi.com/api.php/provide/vod/",
+      "api": "https://suoniapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ffzy_cms",
+      "name": "🎞️ 非凡资源 (老牌综合/豆瓣高分)",
+      "type": 1,
+      "api": "http://ffzy1.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -125,19 +134,19 @@
       "filterable": 1
     },
     {
-      "key": "guangsu_cms",
-      "name": "⚡ 光速资源 (高速CDN/体育赛事)",
+      "key": "wujin_cms",
+      "name": "♾️ 无尽资源 (综合/动漫/短剧)",
       "type": 1,
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "wujin_cms",
-      "name": "♾️ 无尽资源 (综合/动漫/短剧)",
+      "key": "guangsu_cms",
+      "name": "⚡ 光速资源 (高速CDN/体育赛事)",
       "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -170,10 +179,10 @@
       "filterable": 1
     },
     {
-      "key": "ffzy_cms",
-      "name": "🎞️ 非凡资源 (老牌综合/豆瓣高分)",
+      "key": "bfzy_cms",
+      "name": "🌪️ 暴风资源 (爽文短剧/4K综合)",
       "type": 1,
-      "api": "http://ffzy1.tv/api.php/provide/vod/",
+      "api": "https://bfzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -183,15 +192,6 @@
       "name": "🐾 百度资源 (多线容灾/备用源)",
       "type": 1,
       "api": "http://api.apibdzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "bfzy_cms",
-      "name": "🌪️ 暴风资源 (爽文短剧/4K综合)",
-      "type": 1,
-      "api": "http://bfzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -209,7 +209,7 @@
       "key": "lzi_cms",
       "name": "🎬 量子资源 (综合/短剧/秒播)",
       "type": 1,
-      "api": "http://cj.lziapi.com/api.php/provide/vod/",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
