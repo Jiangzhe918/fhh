@@ -55,7 +55,7 @@ class Spider(BaseSpider):
         },
         "ffzy": {
             "name": "🎞️非凡资源",
-            "api": "http://ffzy5.tv/api.php/provide/vod/",
+            "api": "http://ffzy1.tv/api.php/provide/vod/",
             "flag_keys": ["ffm3u8", "ffzy"]
         },
         "suoni": {
@@ -70,7 +70,7 @@ class Spider(BaseSpider):
         },
         "bfzy": {
             "name": "🌪️暴风资源",
-            "api": "https://app.bfzyapi.com/api.php/provide/vod/",
+            "api": "http://bfzyapi.com/api.php/provide/vod/",
             "flag_keys": ["bfzym3u8", "bfzy"]
         },
         "ikun": {
@@ -100,7 +100,7 @@ class Spider(BaseSpider):
         },
         "wujin": {
             "name": "♾️无尽资源",
-            "api": "https://api.wujinapi.me/api.php/provide/vod/",
+            "api": "https://api.wujinapi.com/api.php/provide/vod/",
             "flag_keys": ["wjm3u8", "wujin"]
         },
         "haohua": {
@@ -110,7 +110,7 @@ class Spider(BaseSpider):
         },
         "baidu": {
             "name": "🐾百度资源",
-            "api": "https://api.apibdzy.com/api.php/provide/vod/",
+            "api": "http://api.apibdzy.com/api.php/provide/vod/",
             "flag_keys": ["bdxm3u8", "bdzy"]
         },
         "360zy": {
