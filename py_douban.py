@@ -84,7 +84,7 @@ class Spider(BaseSpider):
         },
         "wujin": {
             "name": "♾️无尽资源",
-            "api": "https://api.wujinapi.me/api.php/provide/vod/"
+            "api": "https://api.wujinapi.cc/api.php/provide/vod/"
         },
         "haohua": {
             "name": "💎豪华资源",
@@ -92,7 +92,7 @@ class Spider(BaseSpider):
         },
         "baidu": {
             "name": "🐾百度资源",
-            "api": "https://api.apibdzy.com/api.php/provide/vod/"
+            "api": "http://api.apibdzy.com/api.php/provide/vod/"
         },
         "360zy": {
             "name": "🛡️360资源",

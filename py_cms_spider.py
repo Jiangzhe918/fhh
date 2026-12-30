@@ -100,7 +100,7 @@ class Spider(BaseSpider):
         },
         "wujin": {
             "name": "♾️无尽资源",
-            "api": "https://api.wujinapi.me/api.php/provide/vod/",
+            "api": "https://api.wujinapi.cc/api.php/provide/vod/",
             "flag_keys": ["wjm3u8", "wujin"]
         },
         "haohua": {
@@ -110,7 +110,7 @@ class Spider(BaseSpider):
         },
         "baidu": {
             "name": "🐾百度资源",
-            "api": "https://api.apibdzy.com/api.php/provide/vod/",
+            "api": "http://api.apibdzy.com/api.php/provide/vod/",
             "flag_keys": ["bdxm3u8", "bdzy"]
         },
         "360zy": {
