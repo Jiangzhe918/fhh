@@ -55,12 +55,12 @@ class Spider(BaseSpider):
         },
         "ffzy": {
             "name": "🎞️非凡资源",
-            "api": "http://ffzy5.tv/api.php/provide/vod/",
+            "api": "http://ffzy1.tv/api.php/provide/vod/",
             "flag_keys": ["ffm3u8", "ffzy"]
         },
         "suoni": {
             "name": "🎧索尼资源",
-            "api": "http://suoniapi.com/api.php/provide/vod/",
+            "api": "https://suoniapi.com/api.php/provide/vod/",
             "flag_keys": ["snm3u8", "suoni"]
         },
         "jisu": {
@@ -75,7 +75,7 @@ class Spider(BaseSpider):
         },
         "ikun": {
             "name": "🏀iKun资源",
-            "api": "https://ikunzyapi.com/api.php/provide/vod/",
+            "api": "http://ikunzyapi.com/api.php/provide/vod/",
             "flag_keys": ["ikm3u8", "ikun"]
         },
         "wolong": {
@@ -95,7 +95,7 @@ class Spider(BaseSpider):
         },
         "hongniu": {
             "name": "🐂红牛资源",
-            "api": "https://hongniuzy2.com/api.php/provide/vod/",
+            "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
             "flag_keys": ["hnm3u8", "hongniu"]
         },
         "wujin": {
@@ -115,7 +115,7 @@ class Spider(BaseSpider):
         },
         "360zy": {
             "name": "🛡️360资源",
-            "api": "https://360zy.com/api.php/provide/vod/",
+            "api": "https://360zy5.com/api.php/provide/vod/",
             "flag_keys": ["360m3u8", "360zy"]
         },
         "haiwaikan": {
