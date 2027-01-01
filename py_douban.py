@@ -48,7 +48,7 @@ class Spider(BaseSpider):
         },
         "ffzy": {
             "name": "🎞️非凡资源",
-            "api": "http://ffzy5.tv/api.php/provide/vod/"
+            "api": "http://ffzy1.tv/api.php/provide/vod/"
         },
         "suoni": {
             "name": "🎧索尼资源",
@@ -80,7 +80,7 @@ class Spider(BaseSpider):
         },
         "hongniu": {
             "name": "🐂红牛资源",
-            "api": "https://hongniuzy2.com/api.php/provide/vod/"
+            "api": "https://www.hongniuzy2.com/api.php/provide/vod/"
         },
         "wujin": {
             "name": "♾️无尽资源",
