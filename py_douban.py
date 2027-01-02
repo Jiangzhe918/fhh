@@ -48,7 +48,7 @@ class Spider(BaseSpider):
         },
         "ffzy": {
             "name": "🎞️非凡资源",
-            "api": "http://ffzy5.tv/api.php/provide/vod/"
+            "api": "http://ffzy1.tv/api.php/provide/vod/"
         },
         "suoni": {
             "name": "🎧索尼资源",
@@ -64,7 +64,7 @@ class Spider(BaseSpider):
         },
         "ikun": {
             "name": "🏀iKun资源",
-            "api": "https://ikunzyapi.com/api.php/provide/vod/"
+            "api": "http://ikunzyapi.com/api.php/provide/vod/"
         },
         "wolong": {
             "name": "🐉卧龙资源",
@@ -84,7 +84,7 @@ class Spider(BaseSpider):
         },
         "wujin": {
             "name": "♾️无尽资源",
-            "api": "https://api.wujinapi.cc/api.php/provide/vod/"
+            "api": "https://api.wujinapi.me/api.php/provide/vod/"
         },
         "haohua": {
             "name": "💎豪华资源",
@@ -92,11 +92,11 @@ class Spider(BaseSpider):
         },
         "baidu": {
             "name": "🐾百度资源",
-            "api": "http://api.apibdzy.com/api.php/provide/vod/"
+            "api": "https://api.apibdzy.com/api.php/provide/vod/"
         },
         "360zy": {
             "name": "🛡️360资源",
-            "api": "https://360zy5.com/api.php/provide/vod/"
+            "api": "https://360zy.com/api.php/provide/vod/"
         },
         "haiwaikan": {
             "name": "🌍海外看",
